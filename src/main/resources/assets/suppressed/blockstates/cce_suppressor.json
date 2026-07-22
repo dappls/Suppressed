@@ -1,0 +1,57 @@
+{
+  "variants": {
+    "facing=up,lectern_facing=north": {
+      "model": "suppressed:block/lectern"
+    },
+    "facing=up,lectern_facing=east": {
+      "model": "suppressed:block/lectern",
+      "y": 90
+    },
+    "facing=up,lectern_facing=south": {
+      "model": "suppressed:block/lectern",
+      "y": 180
+    },
+    "facing=up,lectern_facing=west": {
+      "model": "suppressed:block/lectern",
+      "y": 270
+    },
+    "facing=down,lectern_facing=north": {
+      "model": "suppressed:block/lectern",
+      "x": 180,
+      "y": 180
+    },
+    "facing=down,lectern_facing=east": {
+      "model": "suppressed:block/lectern",
+      "x": 180,
+      "y": 270
+    },
+    "facing=down,lectern_facing=south": {
+      "model": "suppressed:block/lectern",
+      "x": 180
+    },
+    "facing=down,lectern_facing=west": {
+      "model": "suppressed:block/lectern",
+      "x": 180,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "suppressed:block/lectern",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "suppressed:block/lectern",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "suppressed:block/lectern",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "suppressed:block/lectern",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

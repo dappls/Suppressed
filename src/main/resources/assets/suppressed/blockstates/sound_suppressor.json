@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "suppressed:block/sound_suppressor_sculk"
+    },
+    "facing=east": {
+      "model": "suppressed:block/sound_suppressor_sculk",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "suppressed:block/sound_suppressor_sculk",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "suppressed:block/sound_suppressor_sculk",
+      "y": 270
+    }
+  }
+}

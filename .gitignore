@@ -1,0 +1,59 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# claude code (local machine settings)
+
+.claude/
+
+# decompiled minecraft reference (Mojang content — never publish these)
+# Anchored to the repo root so the mod's own src/main/resources/{assets,data} are kept.
+
+/assets/
+/data/
+/net/
+
+# local dev tooling & scratch (reverse-engineering aids, not part of the mod)
+
+__pycache__/
+*.pyc
+find_usages.py
+serialize_on_update.py
+blocks.txt
